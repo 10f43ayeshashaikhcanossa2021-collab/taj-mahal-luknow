@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #F5F1E9;
+  --color-white: #FFFFFF;
+  --color-gold: #C0A16B;
+  --color-charcoal: #302C27;
+  --color-sand: #E7DFD2;
+  --color-bronze: #765B45;
+  --color-sage: #8B927C;
+  --color-warm-grey: #777168;
+  --color-border: #DED7CA;
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  :root {
+    --bg-ivory: #F5F1E9;
+    --bg-white: #FFFFFF;
+    --bg-sand: #E7DFD2;
+    --accent-gold: #C0A16B;
+    --accent-bronze: #765B45;
+    --accent-sage: #8B927C;
+    --text-charcoal: #302C27;
+    --text-warm-grey: #777168;
+    --border-soft: #DED7CA;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: #F5F1E9;
+    color: #302C27;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #C0A16B;
+    outline-offset: 3px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Royal Ivory scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5F1E9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C0A16B;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #765B45;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Champagne Gold carousel pagination */
+.swiper-pagination-bullet {
+  width: 24px !important;
+  height: 2px !important;
+  border-radius: 0 !important;
+  background: #C0A16B !important;
+  opacity: 0.35 !important;
+  transition: opacity 0.25s ease, width 0.25s ease !important;
+}
+
+.swiper-pagination-bullet-active {
+  width: 40px !important;
+  opacity: 1 !important;
+}

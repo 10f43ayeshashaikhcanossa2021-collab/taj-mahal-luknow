@@ -1,0 +1,6 @@
+{
+  "name": "Taj Mahal, Lucknow",
+  "description": "An editorial luxury hospitality experience for Taj Mahal, Lucknow in Vipin Khand, Gomti Nagar — showcasing Awadhi heritage, rooms and suites, dining, J Wellness Circle, celebrations, and official reservations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
