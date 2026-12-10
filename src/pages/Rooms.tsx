@@ -35,9 +35,9 @@ export function Rooms({ onOpenBooking }: RoomsProps) {
         imageAlt="Executive Suite interior at Taj Mahal, Lucknow"
       />
 
-      <section className="bg-[#F5F1E9] py-14 sm:py-20 px-5 sm:px-8">
+      <section className="bg-[#F5F1E9] py-8 sm:py-20 px-4 sm:px-8">
         <div className="max-w-[1380px] mx-auto">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 mb-10 border-b border-[#DED7CA]">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:gap-4 pb-4 mb-6 sm:pb-6 sm:mb-10 border-b border-[#DED7CA]">
             <div className="flex items-center gap-2" role="tablist" aria-label="Filter room categories">
               {(['All', 'Rooms', 'Suites'] as const).map((tab) => (
                 <button
@@ -46,7 +46,7 @@ export function Rooms({ onOpenBooking }: RoomsProps) {
                   role="tab"
                   aria-selected={filter === tab}
                   onClick={() => setFilter(tab)}
-                  className={`px-5 py-2.5 rounded-[2px] text-xs tracking-[0.15em] uppercase font-medium transition-colors cursor-pointer ${
+                  className={`px-4 sm:px-5 py-2 sm:py-2.5 rounded-[2px] text-xs tracking-[0.15em] uppercase font-medium transition-colors cursor-pointer ${
                     filter === tab
                       ? 'bg-[#C0A16B] text-[#302C27] font-semibold'
                       : 'text-[#765B45] hover:text-[#302C27] hover:bg-[#E7DFD2]'
@@ -61,7 +61,7 @@ export function Rooms({ onOpenBooking }: RoomsProps) {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-8">
             {filteredRooms.map((room, idx) => (
               <RoomCard
                 key={room.id}

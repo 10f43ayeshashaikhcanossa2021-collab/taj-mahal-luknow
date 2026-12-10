@@ -70,11 +70,11 @@ export function Navbar({ onOpenBooking }: NavbarProps) {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isTransparent
-          ? 'bg-gradient-to-b from-[#302C27]/65 via-[#302C27]/25 to-transparent py-5'
-          : 'bg-[#F5F1E9]/96 backdrop-blur-md border-b border-[#DED7CA] py-3.5 shadow-[0_6px_24px_-12px_rgba(48,44,39,0.12)]'
+          ? 'bg-gradient-to-b from-[#302C27]/65 via-[#302C27]/25 to-transparent py-3.5 sm:py-5'
+          : 'bg-[#F5F1E9]/96 backdrop-blur-md border-b border-[#DED7CA] py-2.5 sm:py-3.5 shadow-[0_6px_24px_-12px_rgba(48,44,39,0.12)]'
       }`}
     >
-      <div className="max-w-[1380px] mx-auto px-5 sm:px-8 flex items-center justify-between gap-6 lg:gap-8">
+      <div className="max-w-[1380px] mx-auto px-4 sm:px-8 flex items-center justify-between gap-4 lg:gap-8">
         {/* Zone 1: Single-line brand wordmark */}
         <Link
           to="/"
@@ -173,7 +173,7 @@ export function Navbar({ onOpenBooking }: NavbarProps) {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -12 }}
             transition={{ duration: 0.22, ease: [0.16, 1, 0.3, 1] }}
-            className="lg:hidden bg-[#F5F1E9] border-t border-[#DED7CA] px-6 py-6 max-h-[82vh] overflow-y-auto shadow-lg"
+            className="lg:hidden bg-[#F5F1E9] border-t border-[#DED7CA] px-4 sm:px-6 py-4 sm:py-6 max-h-[82vh] overflow-y-auto shadow-lg"
           >
             <nav aria-label="Mobile Navigation" className="flex flex-col divide-y divide-[#DED7CA]">
               {[
@@ -189,7 +189,7 @@ export function Navbar({ onOpenBooking }: NavbarProps) {
                   to={item.to}
                   end={item.to === '/'}
                   className={({ isActive }) =>
-                    `py-3.5 text-lg font-serif tracking-wide transition-colors ${
+                    `py-2.5 sm:py-3.5 text-lg font-serif tracking-wide transition-colors ${
                       isActive ? 'text-[#765B45] font-medium' : 'text-[#302C27]'
                     }`
                   }
@@ -200,19 +200,19 @@ export function Navbar({ onOpenBooking }: NavbarProps) {
               <button
                 type="button"
                 onClick={handleContactClick}
-                className="py-3.5 text-lg font-serif tracking-wide text-[#302C27] text-left cursor-pointer"
+                className="py-2.5 sm:py-3.5 text-lg font-serif tracking-wide text-[#302C27] text-left cursor-pointer"
               >
                 Contact
               </button>
             </nav>
-            <div className="mt-6">
+            <div className="mt-4 sm:mt-6">
               <button
                 type="button"
                 onClick={() => {
                   setMobileOpen(false);
                   onOpenBooking();
                 }}
-                className="w-full py-3.5 bg-[#C0A16B] text-[#302C27] rounded-[2px] text-xs tracking-[0.18em] uppercase font-semibold hover:bg-[#765B45] hover:text-[#FFFFFF] transition-colors cursor-pointer"
+                className="w-full py-3 bg-[#C0A16B] text-[#302C27] rounded-[2px] text-xs tracking-[0.18em] uppercase font-semibold hover:bg-[#765B45] hover:text-[#FFFFFF] transition-colors cursor-pointer"
               >
                 Book Now
               </button>

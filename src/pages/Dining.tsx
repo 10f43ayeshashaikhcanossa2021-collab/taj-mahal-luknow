@@ -24,8 +24,8 @@ export function Dining({ onOpenConcierge }: DiningProps) {
         imageAlt="Oudhyana royal Awadhi dining room at Taj Mahal, Lucknow"
       />
 
-      <section className="bg-[#F5F1E9] py-16 sm:py-24 px-5 sm:px-8">
-        <div className="max-w-[1380px] mx-auto space-y-16 sm:space-y-24">
+      <section className="bg-[#F5F1E9] py-8 sm:py-24 px-4 sm:px-8">
+        <div className="max-w-[1380px] mx-auto space-y-7 sm:space-y-24">
           {DINING_DATA.map((venue, idx) => {
             const isEven = idx % 2 === 0;
             return (
@@ -35,10 +35,10 @@ export function Dining({ onOpenConcierge }: DiningProps) {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: '-80px' }}
                 transition={{ duration: 0.65, ease: [0.16, 1, 0.3, 1] }}
-                className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch bg-[#FFFFFF] border border-[#DED7CA] shadow-[0_12px_36px_-22px_rgba(48,44,39,0.1)]"
+                className="grid grid-cols-1 lg:grid-cols-12 gap-0 sm:gap-8 lg:gap-12 items-stretch bg-[#FFFFFF] border border-[#DED7CA] shadow-[0_12px_36px_-22px_rgba(48,44,39,0.1)]"
               >
                 <div
-                  className={`group lg:col-span-6 overflow-hidden bg-[#E7DFD2] min-h-[320px] lg:min-h-[440px] ${
+                  className={`group lg:col-span-6 overflow-hidden bg-[#E7DFD2] min-h-[220px] sm:min-h-[320px] lg:min-h-[440px] ${
                     isEven ? 'lg:order-1' : 'lg:order-2'
                   }`}
                 >
@@ -49,13 +49,13 @@ export function Dining({ onOpenConcierge }: DiningProps) {
                     kenBurns="cinematic"
                     intervalMs={5600 + idx * 450}
                     showControls
-                    className="w-full h-full min-h-[320px] lg:min-h-[440px]"
+                    className="w-full h-full min-h-[220px] sm:min-h-[320px] lg:min-h-[440px]"
                     imgClassName={`object-cover ${venue.focalClass}`}
                   />
                 </div>
 
                 <div
-                  className={`lg:col-span-6 p-7 sm:p-10 lg:p-12 flex flex-col justify-between ${
+                  className={`lg:col-span-6 p-5 sm:p-10 lg:p-12 flex flex-col justify-between ${
                     isEven ? 'lg:order-2' : 'lg:order-1'
                   }`}
                 >
@@ -66,21 +66,21 @@ export function Dining({ onOpenConcierge }: DiningProps) {
                       <span className="tabular-nums">{venue.serviceWindow}</span>
                     </div>
 
-                    <h2 className="font-serif text-3xl sm:text-4xl text-[#302C27] mt-2">
+                    <h2 className="font-serif text-3xl sm:text-4xl text-[#302C27] mt-1.5 sm:mt-2">
                       {venue.name}
                     </h2>
-                    <p className="mt-2 font-serif italic text-lg text-[#765B45]">
+                    <p className="mt-1.5 sm:mt-2 font-serif italic text-base sm:text-lg text-[#765B45]">
                       {venue.tagline}
                     </p>
-                    <p className="mt-4 text-[15px] text-[#777168] leading-[1.75]">
+                    <p className="mt-3 sm:mt-4 text-[14.5px] sm:text-[15px] text-[#777168] leading-[1.65] sm:leading-[1.75]">
                       {venue.description}
                     </p>
 
-                    <div className="mt-6 pt-6 border-t border-[#DED7CA]">
-                      <p className="text-[11px] tracking-[0.18em] uppercase text-[#765B45] mb-3">
+                    <div className="mt-4 pt-4 sm:mt-6 sm:pt-6 border-t border-[#DED7CA]">
+                      <p className="text-[11px] tracking-[0.18em] uppercase text-[#765B45] mb-2 sm:mb-3">
                         Setting · {venue.seatingStyle}
                       </p>
-                      <ul className="space-y-2 text-sm text-[#302C27]">
+                      <ul className="space-y-1.5 sm:space-y-2 text-sm text-[#302C27]">
                         {venue.signatureHighlights.map((highlight) => (
                           <li key={highlight} className="flex items-start gap-2.5">
                             <Check
@@ -94,7 +94,7 @@ export function Dining({ onOpenConcierge }: DiningProps) {
                     </div>
                   </div>
 
-                  <div className="mt-8 pt-6 border-t border-[#DED7CA] flex flex-wrap items-center justify-between gap-4">
+                  <div className="mt-5 pt-4 sm:mt-8 sm:pt-6 border-t border-[#DED7CA] flex flex-wrap items-center justify-between gap-3 sm:gap-4">
                     <button
                       type="button"
                       onClick={() =>

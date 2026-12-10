@@ -95,7 +95,7 @@ export function HeroSection({ onExploreClick, onBookStayClick }: HeroSectionProp
   return (
     <section
       aria-label="Taj Mahal Lucknow Cinematic Hero"
-      className="relative w-full min-h-[92vh] lg:min-h-screen flex flex-col justify-end overflow-hidden bg-[#302C27]"
+      className="relative w-full min-h-[78vh] sm:min-h-[90vh] lg:min-h-screen flex flex-col justify-end overflow-hidden bg-[#302C27]"
     >
       {/* Full-Bleed Architectural Footage Showcase */}
       <div className="absolute inset-0 z-0 overflow-hidden">
@@ -160,13 +160,13 @@ export function HeroSection({ onExploreClick, onBookStayClick }: HeroSectionProp
       </div>
 
       {/* Foreground Content */}
-      <div className="relative z-10 w-full max-w-[1380px] mx-auto px-5 sm:px-8 pt-36 pb-24 sm:pb-28 lg:pb-32">
+      <div className="relative z-10 w-full max-w-[1380px] mx-auto px-4 sm:px-8 pt-24 pb-16 sm:pt-36 sm:pb-28 lg:pb-32">
         <div className="max-w-4xl">
           <motion.div
             initial={{ opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.12, ease: [0.16, 1, 0.3, 1] }}
-            className="flex items-center gap-3 mb-5"
+            className="flex items-center gap-3 mb-3 sm:mb-5"
           >
             <span className="w-8 h-[1px] bg-[#C0A16B]" aria-hidden="true" />
             <p className="text-[11px] sm:text-xs tracking-[0.26em] uppercase text-[#C0A16B] font-medium">
@@ -178,7 +178,7 @@ export function HeroSection({ onExploreClick, onBookStayClick }: HeroSectionProp
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.9, delay: 0.25, ease: [0.16, 1, 0.3, 1] }}
-            className="font-serif font-normal text-[#FFFFFF] text-[clamp(2.75rem,5.4vw,5.25rem)] leading-[1.03] tracking-[-0.015em]"
+            className="font-serif font-normal text-[#FFFFFF] text-[clamp(2.35rem,5.4vw,5.25rem)] leading-[1.03] tracking-[-0.015em]"
           >
             Where Royalty Meets{' '}
             <em className="italic font-normal text-[#F5F1E9]">Timeless Elegance.</em>
@@ -188,7 +188,7 @@ export function HeroSection({ onExploreClick, onBookStayClick }: HeroSectionProp
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
-            className="mt-6 text-base sm:text-lg text-[#F5F1E9]/92 leading-[1.75] max-w-2xl"
+            className="mt-4 sm:mt-6 text-[15px] sm:text-lg text-[#F5F1E9]/92 leading-[1.65] sm:leading-[1.75] max-w-2xl"
           >
             Along the tranquil banks of the Gomti River, Awadhi architectural grace meets serene
             gardens, 98 guest rooms, 10 suites, and the revered culinary heritage of Oudhyana.
@@ -198,19 +198,19 @@ export function HeroSection({ onExploreClick, onBookStayClick }: HeroSectionProp
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.75, delay: 0.54, ease: [0.16, 1, 0.3, 1] }}
-            className="mt-9 flex flex-wrap items-center gap-4 sm:gap-5"
+            className="mt-6 sm:mt-9 flex flex-wrap items-center gap-3 sm:gap-5"
           >
             <button
               type="button"
               onClick={onExploreClick}
-              className="px-8 py-4 bg-[#C0A16B] text-[#302C27] rounded-[2px] text-[11px] tracking-[0.2em] uppercase font-semibold hover:bg-[#cfb37f] hover:-translate-y-0.5 transition-all duration-200 whitespace-nowrap cursor-pointer"
+              className="px-6 py-3.5 sm:px-8 sm:py-4 bg-[#C0A16B] text-[#302C27] rounded-[2px] text-[11px] tracking-[0.2em] uppercase font-semibold hover:bg-[#cfb37f] hover:-translate-y-0.5 transition-all duration-200 whitespace-nowrap cursor-pointer"
             >
               Explore the Hotel
             </button>
             <button
               type="button"
               onClick={onBookStayClick}
-              className="px-8 py-4 bg-transparent border border-[#FFFFFF]/75 text-[#FFFFFF] rounded-[2px] text-[11px] tracking-[0.2em] uppercase font-medium hover:border-[#C0A16B] hover:text-[#C0A16B] hover:-translate-y-0.5 transition-all duration-200 whitespace-nowrap cursor-pointer"
+              className="px-6 py-3.5 sm:px-8 sm:py-4 bg-transparent border border-[#FFFFFF]/75 text-[#FFFFFF] rounded-[2px] text-[11px] tracking-[0.2em] uppercase font-medium hover:border-[#C0A16B] hover:text-[#C0A16B] hover:-translate-y-0.5 transition-all duration-200 whitespace-nowrap cursor-pointer"
             >
               Book Your Stay
             </button>
@@ -222,7 +222,7 @@ export function HeroSection({ onExploreClick, onBookStayClick }: HeroSectionProp
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.8, delay: 0.7 }}
-          className="mt-12 sm:mt-14 pt-5 border-t border-[#FFFFFF]/20 flex flex-col lg:flex-row lg:items-center justify-between gap-5"
+          className="mt-7 sm:mt-14 pt-4 sm:pt-5 border-t border-[#FFFFFF]/20 flex flex-col lg:flex-row lg:items-center justify-between gap-3.5 sm:gap-5"
         >
           <div
             className="flex flex-wrap items-center gap-4 sm:gap-7"
@@ -317,7 +317,7 @@ export function HeroSection({ onExploreClick, onBookStayClick }: HeroSectionProp
       <motion.div
         style={{ opacity: indicatorOpacity, y: indicatorY }}
         aria-hidden={isIndicatorHidden}
-        className={`absolute left-1/2 -translate-x-1/2 bottom-10 sm:bottom-14 z-20 ${
+        className={`hidden sm:block absolute left-1/2 -translate-x-1/2 bottom-14 z-20 ${
           isIndicatorHidden ? 'pointer-events-none' : 'pointer-events-auto'
         }`}
       >

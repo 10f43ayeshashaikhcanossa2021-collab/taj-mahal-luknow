@@ -18,7 +18,7 @@ export function GalleryPage() {
         imageAlt="Twilight exterior of Taj Mahal, Lucknow"
       />
 
-      <section className="bg-[#302C27] text-[#F5F1E9] py-14 sm:py-20 px-5 sm:px-8">
+      <section className="bg-[#302C27] text-[#F5F1E9] py-8 sm:py-20 px-4 sm:px-8">
         <div className="max-w-[1380px] mx-auto">
           <GalleryShowcase theme="dark" />
         </div>

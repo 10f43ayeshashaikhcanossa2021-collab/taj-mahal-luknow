@@ -18,6 +18,7 @@ interface CinematicMediaProps {
   className?: string;
   imgClassName?: string;
   intervalMs?: number;
+  transitionDurationSec?: number;
   kenBurns?: 'gentle' | 'cinematic' | 'none';
   direction?: KenBurnsDirection;
   showControls?: boolean;
@@ -79,6 +80,7 @@ export function CinematicMedia({
   className = '',
   imgClassName = 'object-cover object-center',
   intervalMs = 5600,
+  transitionDurationSec = 1.6,
   kenBurns = 'gentle',
   direction = 'auto',
   showControls = false,
@@ -86,7 +88,7 @@ export function CinematicMedia({
   loading = 'lazy',
 }: CinematicMediaProps) {
   const containerRef = useRef<HTMLDivElement>(null);
-  const isInView = useInView(containerRef, { margin: '80px' });
+  const isInView = useInView(containerRef, { margin: '120px' });
   const prefersReducedMotion = useReducedMotion();
 
   const validSources = sources.filter(Boolean);
@@ -104,6 +106,16 @@ export function CinematicMedia({
   useEffect(() => {
     setActiveIndex(0);
   }, [sources.join('|')]);
+
+  // Preload subsequent images when near viewport so transitions never flash or pop
+  useEffect(() => {
+    if (!hasMultiple || !isInView) return;
+    validSources.forEach((src) => {
+      const img = new window.Image();
+      img.referrerPolicy = 'no-referrer';
+      img.src = src;
+    });
+  }, [hasMultiple, isInView, sources.join('|')]);
 
   useEffect(() => {
     if (!hasMultiple || !isPlaying || !isInView || prefersReducedMotion) return;
@@ -128,14 +140,14 @@ export function CinematicMedia({
   return (
     <div
       ref={containerRef}
-      className={`relative overflow-hidden bg-[#E7DFD2] ${className}`}
+      className={`relative overflow-hidden bg-[#2C2722] ${className}`}
     >
       <div
         className={`w-full h-full ${
           hoverZoom ? 'transition-transform duration-700 ease-out group-hover:scale-[1.035]' : ''
         }`}
       >
-        <AnimatePresence mode="sync">
+        <AnimatePresence mode="sync" initial={false}>
           <motion.div
             key={`${currentSrc}-${activeIndex}`}
             initial={{
@@ -150,12 +162,15 @@ export function CinematicMedia({
               x: shouldAnimateMotion ? trajectory.animate.x : '0%',
               y: shouldAnimateMotion ? trajectory.animate.y : '0%',
             }}
-            exit={{ opacity: 0 }}
+            exit={{
+              opacity: 0,
+              transition: { duration: transitionDurationSec, ease: 'easeInOut' },
+            }}
             transition={{
-              opacity: { duration: 1.05, ease: [0.16, 1, 0.3, 1] },
-              scale: { duration: intervalMs / 1000 + 2.4, ease: 'linear' },
-              x: { duration: intervalMs / 1000 + 2.4, ease: 'linear' },
-              y: { duration: intervalMs / 1000 + 2.4, ease: 'linear' },
+              opacity: { duration: transitionDurationSec, ease: 'easeInOut' },
+              scale: { duration: intervalMs / 1000 + 2.6, ease: 'linear' },
+              x: { duration: intervalMs / 1000 + 2.6, ease: 'linear' },
+              y: { duration: intervalMs / 1000 + 2.6, ease: 'linear' },
             }}
             className="absolute inset-0 will-change-transform"
           >

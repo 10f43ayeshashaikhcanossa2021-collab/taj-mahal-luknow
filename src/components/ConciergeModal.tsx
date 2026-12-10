@@ -79,13 +79,13 @@ export function ConciergeModal({
   };
 
   return (
-    <div className="bg-[#F5F1E9] text-[#302C27] p-6 sm:p-10 w-full max-w-4xl border border-[#DED7CA] shadow-2xl relative">
-      <div className="flex items-start justify-between gap-4 pb-6 mb-6 border-b border-[#DED7CA]">
+    <div className="bg-[#F5F1E9] text-[#302C27] p-4 sm:p-10 w-full max-w-4xl border border-[#DED7CA] shadow-2xl relative">
+      <div className="flex items-start justify-between gap-4 pb-4 mb-4 sm:pb-6 sm:mb-6 border-b border-[#DED7CA]">
         <div>
           <p className="text-[11px] tracking-[0.22em] uppercase text-[#765B45] font-medium">
             Concierge &amp; Reservations Desk
           </p>
-          <h2 className="font-serif text-3xl text-[#302C27] mt-1">
+          <h2 className="font-serif text-2xl sm:text-3xl text-[#302C27] mt-1">
             Connect with Taj Mahal, Lucknow
           </h2>
         </div>
@@ -93,14 +93,14 @@ export function ConciergeModal({
           type="button"
           onClick={onClose}
           aria-label="Close concierge enquiry"
-          className="w-10 h-10 flex items-center justify-center text-[#765B45] hover:text-[#302C27] border border-[#DED7CA] hover:border-[#C0A16B] transition-colors cursor-pointer"
+          className="w-10 h-10 flex items-center justify-center text-[#765B45] hover:text-[#302C27] border border-[#DED7CA] hover:border-[#C0A16B] transition-colors cursor-pointer shrink-0"
         >
           <X className="w-5 h-5" />
         </button>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
-        <div className="lg:col-span-4 bg-[#E7DFD2]/80 text-[#302C27] border border-[#DED7CA] p-6 space-y-5 text-sm">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-8">
+        <div className="lg:col-span-4 bg-[#E7DFD2]/80 text-[#302C27] border border-[#DED7CA] p-4 sm:p-6 space-y-3.5 sm:space-y-5 text-sm">
           <div>
             <p className="text-[10px] tracking-[0.2em] uppercase text-[#765B45] font-semibold">
               Address

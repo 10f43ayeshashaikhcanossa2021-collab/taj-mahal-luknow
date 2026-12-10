@@ -14,10 +14,10 @@ export function Footer({ onOpenBooking, onOpenConcierge }: FooterProps) {
 
   return (
     <footer className="bg-[#302C27] text-[#F5F1E9] border-t border-[#C0A16B]/25">
-      <div className="max-w-[1380px] mx-auto px-5 sm:px-8 py-16 lg:py-20">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 pb-14 border-b border-[#DED7CA]/15">
+      <div className="max-w-[1380px] mx-auto px-4 sm:px-8 py-10 sm:py-16 lg:py-20">
+        <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-12 gap-7 sm:gap-10 lg:gap-8 pb-8 sm:pb-14 border-b border-[#DED7CA]/15">
           {/* Brand Column */}
-          <div className="lg:col-span-4 space-y-5">
+          <div className="col-span-2 lg:col-span-4 space-y-3.5 sm:space-y-5">
             <Link to="/" className="inline-block font-serif text-3xl text-[#F5F1E9]">
               Taj Mahal, Lucknow
             </Link>
@@ -46,11 +46,11 @@ export function Footer({ onOpenBooking, onOpenConcierge }: FooterProps) {
           </div>
 
           {/* Hotel Pages */}
-          <div className="lg:col-span-2 space-y-4">
+          <div className="col-span-1 lg:col-span-2 space-y-3 sm:space-y-4">
             <h3 className="text-xs tracking-[0.18em] uppercase text-[#C0A16B] font-semibold font-sans">
               The Hotel
             </h3>
-            <ul className="space-y-2.5 text-sm text-[#E7DFD2]/85">
+            <ul className="space-y-2 sm:space-y-2.5 text-sm text-[#E7DFD2]/85">
               <li>
                 <Link to="/" className="hover:text-[#C0A16B] transition-colors">
                   Overview
@@ -80,11 +80,11 @@ export function Footer({ onOpenBooking, onOpenConcierge }: FooterProps) {
           </div>
 
           {/* Overview Highlights & Policies */}
-          <div className="lg:col-span-2 space-y-4">
+          <div className="col-span-1 lg:col-span-2 space-y-3 sm:space-y-4">
             <h3 className="text-xs tracking-[0.18em] uppercase text-[#C0A16B] font-semibold font-sans">
               Highlights
             </h3>
-            <ul className="space-y-2.5 text-sm text-[#E7DFD2]/85">
+            <ul className="space-y-2 sm:space-y-2.5 text-sm text-[#E7DFD2]/85">
               <li>
                 <Link to="/gallery" className="hover:text-[#C0A16B] transition-colors">
                   Gallery
@@ -123,11 +123,11 @@ export function Footer({ onOpenBooking, onOpenConcierge }: FooterProps) {
           </div>
 
           {/* Contact & Address */}
-          <div className="lg:col-span-4 space-y-4">
+          <div className="col-span-2 lg:col-span-4 space-y-3 sm:space-y-4">
             <h3 className="text-xs tracking-[0.18em] uppercase text-[#C0A16B] font-semibold font-sans">
               Address &amp; Reservations
             </h3>
-            <div className="space-y-3 text-sm text-[#E7DFD2]/85">
+            <div className="space-y-2.5 sm:space-y-3 text-sm text-[#E7DFD2]/85">
               <p className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-[#C0A16B] shrink-0 mt-0.5" aria-hidden="true" />
                 <span>{HOTEL_INFO.address}</span>
@@ -155,7 +155,7 @@ export function Footer({ onOpenBooking, onOpenConcierge }: FooterProps) {
         </div>
 
         {/* Bottom Quiet Bar */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#E7DFD2]/65">
+        <div className="pt-5 sm:pt-8 flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 text-xs text-[#E7DFD2]/65 text-center sm:text-left">
           <p>
             © {new Date().getFullYear()} Taj Mahal, Lucknow · Indian Hotels Company Limited (IHCL).
             Official property information presented for reference.

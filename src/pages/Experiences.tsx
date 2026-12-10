@@ -34,14 +34,14 @@ export function Experiences({ onOpenConcierge }: ExperiencesProps) {
       />
 
       {/* Wellness & Recreation (Warm Ivory) */}
-      <section className="bg-[#F5F1E9] py-16 sm:py-24 px-5 sm:px-8">
-        <div className="max-w-[1380px] mx-auto space-y-14">
+      <section className="bg-[#F5F1E9] py-8 sm:py-24 px-4 sm:px-8">
+        <div className="max-w-[1380px] mx-auto space-y-7 sm:space-y-14">
           <SectionHeading
             eyebrow="Sanctuary & Leisure"
             title="Holistic Wellness & Riverside Recreation"
           />
 
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-5 sm:gap-8">
             {EXPERIENCES_DATA.map((exp, idx) => (
               <motion.article
                 key={exp.id}
@@ -63,15 +63,15 @@ export function Experiences({ onOpenConcierge }: ExperiencesProps) {
                       className="w-full h-full"
                     />
                   </div>
-                  <div className="p-6 sm:p-8">
+                  <div className="p-5 sm:p-8">
                     <span className="text-[11px] tracking-[0.18em] uppercase text-[#8B927C] font-semibold">
                       {exp.category} · {exp.subtitle}
                     </span>
-                    <h3 className="font-serif text-2xl sm:text-3xl text-[#302C27] mt-2">
+                    <h3 className="font-serif text-2xl sm:text-3xl text-[#302C27] mt-1.5 sm:mt-2">
                       {exp.title}
                     </h3>
-                    <p className="mt-3 text-sm text-[#777168] leading-[1.7]">{exp.description}</p>
-                    <ul className="mt-5 pt-5 border-t border-[#DED7CA] space-y-2 text-xs sm:text-sm text-[#302C27]">
+                    <p className="mt-2 sm:mt-3 text-sm text-[#777168] leading-[1.65] sm:leading-[1.7]">{exp.description}</p>
+                    <ul className="mt-4 pt-4 sm:mt-5 sm:pt-5 border-t border-[#DED7CA] space-y-1.5 sm:space-y-2 text-xs sm:text-sm text-[#302C27]">
                       {exp.details.map((d) => (
                         <li key={d} className="flex items-start gap-2">
                           <Check className="w-4 h-4 text-[#C0A16B] shrink-0 mt-0.5" aria-hidden="true" />
@@ -81,7 +81,7 @@ export function Experiences({ onOpenConcierge }: ExperiencesProps) {
                     </ul>
                   </div>
                 </div>
-                <div className="px-6 sm:px-8 pb-7">
+                <div className="px-5 sm:px-8 pb-5 sm:pb-7">
                   <button
                     type="button"
                     onClick={() =>
@@ -104,9 +104,9 @@ export function Experiences({ onOpenConcierge }: ExperiencesProps) {
       </section>
 
       {/* Celebrations & Event Venues (Soft Sand) */}
-      <section className="bg-[#E7DFD2] text-[#302C27] py-16 sm:py-24 px-5 sm:px-8 border-t border-[#DED7CA]">
+      <section className="bg-[#E7DFD2] text-[#302C27] py-8 sm:py-24 px-4 sm:px-8 border-t border-[#DED7CA]">
         <div className="max-w-[1380px] mx-auto">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 sm:gap-6 mb-6 sm:mb-10">
             <SectionHeading
               eyebrow="Weddings & Conferences"
               title="Celebration Lawns & Banquet Halls"
@@ -133,7 +133,7 @@ export function Experiences({ onOpenConcierge }: ExperiencesProps) {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
             {filteredVenues.map((venue, idx) => (
               <motion.div
                 key={venue.id}
@@ -153,21 +153,21 @@ export function Experiences({ onOpenConcierge }: ExperiencesProps) {
                       className="w-full h-full"
                     />
                   </div>
-                  <div className="p-7 pb-0">
+                  <div className="p-5 pb-0 sm:p-7 sm:pb-0">
                     <span className="text-[11px] tracking-[0.18em] uppercase text-[#765B45] font-medium">
                       {venue.type}
                     </span>
-                    <h3 className="font-serif text-3xl text-[#302C27] mt-2">{venue.name}</h3>
-                    <p className="mt-2 text-xs text-[#777168] tabular-nums">
+                    <h3 className="font-serif text-2xl sm:text-3xl text-[#302C27] mt-1.5 sm:mt-2">{venue.name}</h3>
+                    <p className="mt-1.5 sm:mt-2 text-xs text-[#777168] tabular-nums">
                       {venue.areaOrSetup}
                     </p>
-                    <p className="mt-4 text-sm text-[#777168] leading-[1.7]">
+                    <p className="mt-2.5 sm:mt-4 text-sm text-[#777168] leading-[1.65] sm:leading-[1.7]">
                       {venue.description}
                     </p>
                   </div>
                 </div>
 
-                <div className="p-7 mt-6 pt-5 border-t border-[#DED7CA]">
+                <div className="p-5 mt-4 pt-4 sm:p-7 sm:mt-6 sm:pt-5 border-t border-[#DED7CA]">
                   <p className="text-[11px] tracking-[0.16em] uppercase text-[#765B45] font-medium">
                     Capacity
                   </p>
@@ -175,7 +175,7 @@ export function Experiences({ onOpenConcierge }: ExperiencesProps) {
                   <button
                     type="button"
                     onClick={() => onOpenConcierge('Weddings, Celebrations & Banquets')}
-                    className="mt-5 inline-flex items-center gap-2 text-xs tracking-[0.15em] uppercase font-semibold text-[#302C27] hover:text-[#765B45] cursor-pointer"
+                    className="mt-4 sm:mt-5 inline-flex items-center gap-2 text-xs tracking-[0.15em] uppercase font-semibold text-[#302C27] hover:text-[#765B45] cursor-pointer"
                   >
                     <span>Plan Your Event</span>
                     <ArrowRight className="w-4 h-4 text-[#C0A16B]" aria-hidden="true" />

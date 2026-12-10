@@ -7,6 +7,7 @@ export interface DiningVenue {
   serviceWindow: string;
   seatingStyle: string;
   tagline: string;
+  shortDescription: string;
   description: string;
   signatureHighlights: string[];
   image: string;
@@ -22,6 +23,8 @@ export const DINING_DATA: DiningVenue[] = [
     serviceWindow: 'Lunch & Dinner',
     seatingStyle: 'Intimate Heritage Dining Room',
     tagline: 'Slow-cooked in traditional lagan, degh, and patila vessels.',
+    shortDescription:
+      'Slow-cooked Awadhi dum recipes, delicate kebabs, and fragrant biryanis crafted in heritage copper vessels.',
     description:
       'Taj Mahal, Lucknow’s celebrated specialty restaurant honours centuries-old Awadhi culinary lineages. Master chefs prepare delicate dum dishes, melt-in-the-mouth kebabs, and fragrant biryanis using hand-pounded spices and heirloom techniques.',
     signatureHighlights: [
@@ -40,6 +43,8 @@ export const DINING_DATA: DiningVenue[] = [
     serviceWindow: 'All-Day Dining & Breakfast',
     seatingStyle: 'Sunlit Indoor Dining',
     tagline: 'From morning Lucknowi delicacies to international favourites.',
+    shortDescription:
+      'Sunlit all-day dining celebrating morning Lucknowi delicacies alongside Indian and international favourites.',
     description:
       'An inviting all-day dining room celebrating global flavours alongside comforting Indian classics. Sahib Café hosts the hotel’s signature morning breakfast spread as well as leisurely lunches and dinners.',
     signatureHighlights: [
@@ -58,6 +63,8 @@ export const DINING_DATA: DiningVenue[] = [
     serviceWindow: '5:00 PM – 11:45 PM',
     seatingStyle: 'Evening Lounge & Bar',
     tagline: 'Herb-infused cocktails, rare spirits, and refined evening beats.',
+    shortDescription:
+      'Colonial-inspired evening lounge serving botanical cocktails, rare single malts, and artisanal small plates.',
     description:
       'Named after the poetic cupbearer of classic verse, Saqi pairs colonial-inspired warmth with imaginative botanical cocktails, fine single malts, curated wines, and artisanal bar plates.',
     signatureHighlights: [
@@ -73,9 +80,11 @@ export const DINING_DATA: DiningVenue[] = [
     id: 'alfresco',
     name: 'Alfresco / Verandah',
     cuisine: 'Seasonal Poolside Grills & Continental',
-    serviceWindow: 'Seasonal (October – March, weather permitting)',
+    serviceWindow: 'Oct – Mar · Seasonal',
     seatingStyle: 'Open-Air Poolside Terrace',
     tagline: 'Starlit dining beneath swaying palms beside the pool.',
+    shortDescription:
+      'Starlit poolside terrace beneath swaying palms offering wood-fired continental grills and Indian classics.',
     description:
       'During Lucknow’s pleasant winter and spring months, dining moves outdoors beneath swaying palms beside the swimming pool—serving wood-fired continental grills and Indian favourites under the open sky.',
     signatureHighlights: [

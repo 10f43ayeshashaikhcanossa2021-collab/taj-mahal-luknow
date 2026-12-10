@@ -92,17 +92,17 @@ export function BookingBar({ variant = 'inline', onClose, onOpenConcierge }: Boo
     <div
       className={
         variant === 'modal'
-          ? 'bg-[#F5F1E9] text-[#302C27] p-6 sm:p-10 w-full max-w-4xl border border-[#DED7CA] shadow-2xl relative'
-          : 'bg-[#FFFFFF] border border-[#DED7CA] shadow-[0_18px_48px_-20px_rgba(48,44,39,0.14)] p-6 sm:p-8 lg:px-10'
+          ? 'bg-[#F5F1E9] text-[#302C27] p-4 sm:p-10 w-full max-w-4xl border border-[#DED7CA] shadow-2xl relative'
+          : 'bg-[#FFFFFF] border border-[#DED7CA] shadow-[0_18px_48px_-20px_rgba(48,44,39,0.14)] p-4 sm:p-8 lg:px-10'
       }
     >
       {variant === 'modal' && onClose && (
-        <div className="flex items-start justify-between gap-4 pb-6 mb-6 border-b border-[#DED7CA]">
+        <div className="flex items-start justify-between gap-4 pb-4 mb-4 sm:pb-6 sm:mb-6 border-b border-[#DED7CA]">
           <div>
             <p className="text-[11px] tracking-[0.22em] uppercase text-[#765B45] font-medium">
               Official Taj Reservations
             </p>
-            <h2 className="font-serif text-3xl text-[#302C27] mt-1">
+            <h2 className="font-serif text-2xl sm:text-3xl text-[#302C27] mt-1">
               Reserve Your Stay at Taj Mahal, Lucknow
             </h2>
           </div>
@@ -110,7 +110,7 @@ export function BookingBar({ variant = 'inline', onClose, onOpenConcierge }: Boo
             type="button"
             onClick={onClose}
             aria-label="Close booking panel"
-            className="w-10 h-10 flex items-center justify-center text-[#765B45] hover:text-[#302C27] border border-[#DED7CA] hover:border-[#C0A16B] transition-colors cursor-pointer"
+            className="w-10 h-10 flex items-center justify-center text-[#765B45] hover:text-[#302C27] border border-[#DED7CA] hover:border-[#C0A16B] transition-colors cursor-pointer shrink-0"
           >
             <X className="w-5 h-5" />
           </button>
@@ -118,7 +118,7 @@ export function BookingBar({ variant = 'inline', onClose, onOpenConcierge }: Boo
       )}
 
       <form onSubmit={handleSubmit} noValidate>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-5 items-end">
+        <div className="grid grid-cols-2 lg:grid-cols-6 gap-3.5 sm:gap-5 items-end">
           {/* Check-in */}
           <div className="flex flex-col gap-1.5 border-b border-[#DED7CA] pb-1.5 focus-within:border-[#C0A16B] transition-colors">
             <label
@@ -241,17 +241,17 @@ export function BookingBar({ variant = 'inline', onClose, onOpenConcierge }: Boo
           </div>
 
           {/* Submit */}
-          <div>
+          <div className="col-span-2 sm:col-span-1">
             <button
               type="submit"
-              className="w-full h-12 px-5 bg-[#C0A16B] text-[#302C27] rounded-[2px] text-[11px] tracking-[0.16em] uppercase font-semibold hover:bg-[#765B45] hover:text-[#FFFFFF] hover:-translate-y-0.5 transition-all duration-200 whitespace-nowrap cursor-pointer"
+              className="w-full h-11 sm:h-12 px-5 bg-[#C0A16B] text-[#302C27] rounded-[2px] text-[11px] tracking-[0.16em] uppercase font-semibold hover:bg-[#765B45] hover:text-[#FFFFFF] hover:-translate-y-0.5 transition-all duration-200 whitespace-nowrap cursor-pointer"
             >
               Check Availability
             </button>
           </div>
         </div>
 
-        <div className="mt-4 flex flex-wrap items-center justify-between gap-2 text-[11px] text-[#777168]">
+        <div className="mt-3 sm:mt-4 flex flex-wrap items-center justify-between gap-1.5 sm:gap-2 text-[11px] text-[#777168]">
           <span>
             Check-in from {HOTEL_INFO.checkInTime} · Check-out until {HOTEL_INFO.checkOutTime}
           </span>
