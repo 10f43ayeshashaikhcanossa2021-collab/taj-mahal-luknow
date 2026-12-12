@@ -152,19 +152,22 @@ export function CinematicMedia({
             key={`${currentSrc}-${activeIndex}`}
             initial={{
               opacity: hasMultiple ? 0 : 1,
+              zIndex: 2,
               scale: shouldAnimateMotion ? trajectory.initial.scale : 1,
               x: shouldAnimateMotion ? trajectory.initial.x : '0%',
               y: shouldAnimateMotion ? trajectory.initial.y : '0%',
             }}
             animate={{
               opacity: 1,
+              zIndex: 2,
               scale: shouldAnimateMotion ? trajectory.animate.scale : 1,
               x: shouldAnimateMotion ? trajectory.animate.x : '0%',
               y: shouldAnimateMotion ? trajectory.animate.y : '0%',
             }}
             exit={{
-              opacity: 0,
-              transition: { duration: transitionDurationSec, ease: 'easeInOut' },
+              opacity: 1,
+              zIndex: 1,
+              transition: { duration: transitionDurationSec, ease: 'linear' },
             }}
             transition={{
               opacity: { duration: transitionDurationSec, ease: 'easeInOut' },

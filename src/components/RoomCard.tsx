@@ -32,44 +32,34 @@ export function RoomCard({
       className="group bg-transparent flex flex-col justify-between overflow-visible w-full"
     >
       <div>
-        <div className="px-3 pt-2 pb-1 sm:px-5 sm:pt-3 flex justify-center">
-          <div className="relative w-full max-w-[290px] sm:max-w-[320px] aspect-[673/1035] transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:-translate-y-1 drop-shadow-[0_14px_26px_rgba(48,44,39,0.18)]">
-            <div className="absolute inset-0 z-0 clip-mughal-arch overflow-hidden bg-[#2C2722]">
+        <div className="px-1 pt-2 pb-1 sm:px-2 sm:pt-3 flex justify-center">
+          <div className="relative w-full max-w-[360px] sm:max-w-[390px] aspect-[5/6] transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:-translate-y-1 drop-shadow-[0_14px_26px_rgba(48,44,39,0.18)]">
+            <div className="absolute inset-0 z-0 clip-mughal-arch overflow-hidden bg-[#E7DFD2]">
               <CinematicMedia
                 sources={room.gallery}
                 alt={`${room.name} at Taj Mahal, Lucknow`}
                 title={room.name}
-                kenBurns="gentle"
+                kenBurns="none"
                 intervalMs={6000 + (index % 4) * 450}
-                transitionDurationSec={1.7}
+                transitionDurationSec={1.4}
                 loading="eager"
                 className="w-full h-full"
                 imgClassName={`object-cover ${room.focalClass}`}
               />
-              <div
-                className="absolute inset-0 bg-gradient-to-t from-[#302C27]/80 via-[#302C27]/15 to-transparent pointer-events-none"
-                aria-hidden="true"
-              />
-              <div className="absolute bottom-[7.5%] left-[13%] right-[13%] flex items-center justify-between gap-2 text-[10px] sm:text-[11px] text-[#FFFFFF] tracking-[0.14em] uppercase pointer-events-none">
-                <span className="truncate">{room.viewOrTier}</span>
-                <span className="tabular-nums font-semibold text-[#C0A16B] shrink-0">
-                  {room.size}
-                </span>
-              </div>
             </div>
 
             <img
               src={ARCH_FRAME_CUTOUT_SRC}
               alt=""
               aria-hidden="true"
-              className="relative z-10 w-full h-full object-contain select-none pointer-events-none"
+              className="relative z-10 w-full h-full object-fill select-none pointer-events-none"
             />
           </div>
         </div>
 
         <div className="px-3 sm:px-5 pt-4 sm:pt-5">
-          <p className="text-[11px] tracking-[0.18em] uppercase text-[#765B45] mb-1.5 sm:mb-2">
-            {room.bedding}
+          <p className="text-[11px] tracking-[0.18em] uppercase text-[#765B45] mb-1.5 sm:mb-2 tabular-nums">
+            {room.bedding} · {room.size}
           </p>
           <h3 className="font-serif text-2xl sm:text-[1.85rem] text-[#302C27] leading-snug">
             {room.name}
